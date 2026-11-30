@@ -237,4 +237,3 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ⭐ If this helped you learn something, consider giving the repo a star!
 
-Made with 💻 by **Palak**
